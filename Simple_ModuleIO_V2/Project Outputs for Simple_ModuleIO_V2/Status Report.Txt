@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Simple_ModuleIO_V2.PrjPcb]
+   Generated File[Simple_ModuleIO_V2-RoundHoles.TXT]
+   Generated File[Simple_ModuleIO_V2-SlotHoles.TXT]
+   Generated File[Simple_ModuleIO_V2.LDP]
+   Generated File[Simple_ModuleIO_V2.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 11:48:24 On 25/12/2026

@@ -1,0 +1,283 @@
+Removed Pin From Net: NetName=EARTH Pin=AI-3
+Removed Pin From Net: NetName=EARTH Pin=AI-4
+Removed Pin From Net: NetName=COMMON_IN Pin=DO-1
+Removed Pin From Net: NetName=DO_OUT Pin=DO-2
+Removed Pin From Net: NetName=PWR+ Pin=PWR+-1
+Removed Pin From Net: NetName=PWR+ Pin=PWR+-2
+Removed Pin From Net: NetName=PWR- Pin=PWR--1
+Removed Pin From Net: NetName=PWR- Pin=PWR--2
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=AI
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=C38
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=C39
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=C40
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=D1
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=DO
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=L3
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=LED_AI
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=LED_DO
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet1_PowerSupply Member=PWR+
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet1_PowerSupply Member=PWR-
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=Q1
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=Q2
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=R35
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=R36
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=R37
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=R43
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=R44
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=RL_AI
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=RL_DO
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=TVS7
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=TVS9
+Removed Member From Class: ClassName=Simple_ModuleIO-Sheet3_GPIO Member=U4
+Change Component Footprint: Designator=DI-DC Old Footprint=CONN_1803277_PXC New Footprint=IPL1-102-01-X-S-RA-K
+Change Component Footprint: Designator=DI-WC Old Footprint=CONN_1803277_PXC New Footprint=IPL1-102-01-X-S-RA-K
+Change Component Footprint: Designator=PI Old Footprint=CONN_1803277_PXC New Footprint=IPL1-102-01-X-S-RA-K
+Change Component Footprint: Designator=AI Old Footprint=CONN_1827868 New Footprint=IPL1-102-01-X-S-RA-K
+Change Component Footprint: Designator=DO Old Footprint=CONN_1836189_PXC New Footprint=PET-02-X-X-RA-LC
+Change Component Comment : Designator=DI-DC Old Comment=1803277 New Comment=IPL1-102-01-X-S-RA-K
+Change Component Comment : Designator=DI-WC Old Comment=1803277 New Comment=IPL1-102-01-X-S-RA-K
+Change Component Comment : Designator=PI Old Comment=1803277 New Comment=IPL1-102-01-X-S-RA-K
+Change Component Comment : Designator=AI Old Comment=1827868 New Comment=IPL1-102-01-X-S-RA-K
+Change Component Comment : Designator=DO Old Comment=1836189 New Comment=PET-02-X-X-RA-LC
+Change component parameters: Designator = "AI" ("AI"); Footprint = "CONN_1827868"; UniqueID = "\EYUSWNLS" ("\EYUSWNLS")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPL1-102-01-X-S-RA-K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "DI-DC" ("DI-DC"); Footprint = "CONN_1803277_PXC"; UniqueID = "\NPAFCREH" ("\NPAFCREH")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPL1-102-01-X-S-RA-K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "DI-WC" ("DI-WC"); Footprint = "CONN_1803277_PXC"; UniqueID = "\AHVDRUSK" ("\AHVDRUSK")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPL1-102-01-X-S-RA-K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "DO" ("DO"); Footprint = "CONN_1836189_PXC"; UniqueID = "\AJBVZRUC" ("\AJBVZRUC")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "PET-02-X-X-RA-LC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "PI" ("PI"); Footprint = "CONN_1803277_PXC"; UniqueID = "\EVRXGCZM" ("\EVRXGCZM")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPL1-102-01-X-S-RA-K"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0805N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0805N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22pF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22pF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0805N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CC0805N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1µF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=CR?(SOD-323_SDS)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2026 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "SMC Diode Solutions"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1N4148WSTR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=FL?(FIL_DLW5BTH101TQ2L)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey-Purchase-URL"; Value = "https://snapeda.com/shop?store=DigiKey&id=4300531"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser-Purchase-URL"; Value = "https://snapeda.com/shop?store=Mouser&id=4300531"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "DLW5BTH101TQ2L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Horizontal-4 Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/DLW5BTH101TQ2L/Murata/view-part/4300531/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100 Ohms @100MHz 4A"; VariantName = "[No Variations]"
+Added Component: Designator=J?(IPBT-103-H1-X-S-RA)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/IPBT-103-H1-T-S-RA/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "IPBT-103-H1-T-S-RA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/IPBT-103-H1-T-S-RA/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R?(TE_Connectivity_CRGH0805_IPC_A)
+Add component (AddParameter): Name = "Value"; Value = "120 Ohm 0805"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R?(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1-10K?"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOIC8-N_MC_MCH-L)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2026 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Microchip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MCP2562FD-E/SN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOIC18-W_MC_MCH-L)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Microchip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MCP2515-E/SO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=Y?(CRYSTAL_ABM8G_ABR)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Abracon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ABM8G-16.000MHZ-18-D2Y-T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5VCC Pin=C?-1
+Added Pin To Net: NetName=+5VCC Pin=C?-1
+Added Pin To Net: NetName=GND_ISO Pin=C?-1
+Added Pin To Net: NetName=GND_ISO Pin=C?-1
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=GND_ISO Pin=C?-2
+Added Pin To Net: NetName=+5VCC Pin=CR?-1
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A1
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A2
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A3
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A4
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A5
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A6
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A7
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A8
+Added Pin To Net: NetName=DO_OUT Pin=DO-B1
+Added Pin To Net: NetName=DO_OUT Pin=DO-B2
+Added Pin To Net: NetName=DO_OUT Pin=DO-B3
+Added Pin To Net: NetName=DO_OUT Pin=DO-B4
+Added Pin To Net: NetName=DO_OUT Pin=DO-B5
+Added Pin To Net: NetName=DO_OUT Pin=DO-B6
+Added Pin To Net: NetName=DO_OUT Pin=DO-B7
+Added Pin To Net: NetName=DO_OUT Pin=DO-B8
+Added Pin To Net: NetName=PWR+ Pin=J?-1
+Added Pin To Net: NetName=PWR- Pin=J?-2
+Added Pin To Net: NetName=EARTH Pin=J?-3
+Added Pin To Net: NetName=+5VCC Pin=R?-1
+Added Pin To Net: NetName=+5VCC Pin=R?-1
+Added Pin To Net: NetName=GND_ISO Pin=R?-2
+Added Pin To Net: NetName=GND_ISO Pin=R?-2
+Added Pin To Net: NetName=+5VCC Pin=U?-3
+Added Pin To Net: NetName=GND_ISO Pin=U?-16
+Added Pin To Net: NetName=+5VCC Pin=U?-18
+Added Pin To Net: NetName=GND_ISO Pin=Y?-2
+Added Pin To Net: NetName=GND_ISO Pin=Y?-4
+Change Net Name : Old Net Name=GND_ISO New Net Name=CAN_CS
+Added Pin To Net: NetName=CAN_H Pin=C?-1
+Added Pin To Net: NetName=CAN_H Pin=FL?-1
+Added Pin To Net: NetName=CAN_H Pin=R?-1
+Added Net: Name=CAN_H
+Added Pin To Net: NetName=CAN_INT Pin=U?-12
+Added Net: Name=CAN_INT
+Added Pin To Net: NetName=CAN_L Pin=C?-1
+Added Pin To Net: NetName=CAN_L Pin=FL?-4
+Added Pin To Net: NetName=CAN_L Pin=R?-2
+Added Net: Name=CAN_L
+Added Pin To Net: NetName=CAN_MISO Pin=U?-15
+Added Net: Name=CAN_MISO
+Added Pin To Net: NetName=CAN_MOSI Pin=U?-14
+Added Net: Name=CAN_MOSI
+Added Pin To Net: NetName=CAN_RST Pin=R?-1
+Added Pin To Net: NetName=CAN_RST Pin=U?-17
+Added Net: Name=CAN_RST
+Added Pin To Net: NetName=CAN_RX Pin=U?-2
+Added Pin To Net: NetName=CAN_RX Pin=U?-4
+Added Net: Name=CAN_RX
+Added Pin To Net: NetName=CAN_SCK Pin=U?-13
+Added Net: Name=CAN_SCK
+Added Pin To Net: NetName=CAN_STBY Pin=R?-1
+Added Pin To Net: NetName=CAN_STBY Pin=U?-8
+Added Net: Name=CAN_STBY
+Added Pin To Net: NetName=CAN_TX Pin=U?-1
+Added Pin To Net: NetName=CAN_TX Pin=U?-1
+Added Net: Name=CAN_TX
+Added Pin To Net: NetName=NetC?_1 Pin=C?-1
+Added Pin To Net: NetName=NetC?_1 Pin=CR?-2
+Added Pin To Net: NetName=NetC?_1 Pin=R?-2
+Added Pin To Net: NetName=NetC?_1 Pin=R?-2
+Added Net: Name=NetC?_1
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Added Pin To Net: NetName=OSC1 Pin=C?-2
+Added Pin To Net: NetName=OSC1 Pin=U?-8
+Added Pin To Net: NetName=OSC1 Pin=Y?-1
+Added Net: Name=OSC1
+Added Pin To Net: NetName=OSC2 Pin=C?-2
+Added Pin To Net: NetName=OSC2 Pin=U?-7
+Added Pin To Net: NetName=OSC2 Pin=Y?-3
+Added Net: Name=OSC2
+Change Class Name : Old Net Name=Simple_ModuleIO-Sheet1_PowerSupply New Net Name=Simple_ModuleIO_V2-Sheet1_PowerSupply
+Change Class Name : Old Net Name=Simple_ModuleIO-Sheet2_MCU New Net Name=Simple_ModuleIO_V2-Sheet2_MCU
+Change Class Name : Old Net Name=Simple_ModuleIO-Sheet3_GPIO New Net Name=Simple_ModuleIO_V2-Sheet3_GPIO-1
+Added Class: Name=Simple_ModuleIO_V2-Sheet4_GPIO-2
+Added Class: Name=Simple_ModuleIO_V2-Sheet5_SerialCOM
+Add Differential Pair: Number of nets in differential pair USB_RX is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair USB_TX is 1 instead of 2
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component J? IPBT-103-H1-X-S-RA

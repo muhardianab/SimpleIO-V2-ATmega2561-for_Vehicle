@@ -1,0 +1,6 @@
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=U7
+Added Pin To Net: NetName=CAN_CS Pin=C53-2
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component U5 SN74HC14DR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U6 MCP2515-E/SO

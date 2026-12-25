@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\MUHARDIANAB\Documents\GitHub\ETA_testCandidate-ioMODULE\Simple_ModuleIO_V2\Simple_ModuleIO_V2.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=simple_moduleio_v2-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=simple_moduleio_v2-slotholes.txt|DrillLayers=gtl,g1,g2,gbl

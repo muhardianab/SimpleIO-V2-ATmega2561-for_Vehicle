@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|FileName=Simple_ModuleIO_V2-Sheet1_PowerSupply.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|FileName=Simple_ModuleIO_V2-Sheet2_MCU.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|FileName=Simple_ModuleIO_V2-Sheet3_GPIO-1.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|FileName=Simple_ModuleIO_V2-Sheet4_GPIO-2.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=Simple_ModuleIO_V2-Sheet0_Concept.SchDoc|FileName=Simple_ModuleIO_V2-Sheet5_SerialCOM.SchDoc|SheetNumber=6

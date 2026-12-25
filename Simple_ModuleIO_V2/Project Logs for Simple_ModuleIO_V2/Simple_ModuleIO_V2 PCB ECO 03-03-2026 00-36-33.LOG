@@ -1,0 +1,68 @@
+Removed Pin From Net: NetName=AI+ Pin=AI-1
+Removed Pin From Net: NetName=AI- Pin=AI-2
+Removed Pin From Net: NetName=DI_DRY-P Pin=DI-DC-1
+Removed Pin From Net: NetName=DI_DRY-N Pin=DI-DC-2
+Removed Pin From Net: NetName=DIWC_9-36VDC Pin=DI-WC-1
+Removed Pin From Net: NetName=DIWC_COMMON_GND Pin=DI-WC-2
+Removed Pin From Net: NetName=PI_9-36VDC Pin=PI-1
+Removed Pin From Net: NetName=PI_COMMON_GND Pin=PI-2
+Added Component: Designator=DO(PET-02-X-X-RA-LC)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PET-02-X-X-RA-LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PS(IPBT-103-H1-X-S-RA)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/IPBT-103-H1-T-S-RA/Samtec/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "IPBT-103-H1-T-S-RA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/IPBT-103-H1-T-S-RA/Samtec/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=AI- Pin=AI-1
+Added Pin To Net: NetName=AI+ Pin=AI-2
+Added Pin To Net: NetName=DI_DRY-N Pin=DI-DC-1
+Added Pin To Net: NetName=DI_DRY-P Pin=DI-DC-2
+Added Pin To Net: NetName=DIWC_COMMON_GND Pin=DI-WC-1
+Added Pin To Net: NetName=DIWC_9-36VDC Pin=DI-WC-2
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A1
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A2
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A3
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A4
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A5
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A6
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A7
+Added Pin To Net: NetName=COMMON_IN Pin=DO-A8
+Added Pin To Net: NetName=DO_OUT Pin=DO-B1
+Added Pin To Net: NetName=DO_OUT Pin=DO-B2
+Added Pin To Net: NetName=DO_OUT Pin=DO-B3
+Added Pin To Net: NetName=DO_OUT Pin=DO-B4
+Added Pin To Net: NetName=DO_OUT Pin=DO-B5
+Added Pin To Net: NetName=DO_OUT Pin=DO-B6
+Added Pin To Net: NetName=DO_OUT Pin=DO-B7
+Added Pin To Net: NetName=DO_OUT Pin=DO-B8
+Added Pin To Net: NetName=PI_COMMON_GND Pin=PI-1
+Added Pin To Net: NetName=PI_9-36VDC Pin=PI-2
+Added Pin To Net: NetName=PWR+ Pin=PS-1
+Added Pin To Net: NetName=PWR- Pin=PS-2
+Added Pin To Net: NetName=EARTH Pin=PS-3
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component DO PET-02-X-X-RA-LC
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS IPBT-103-H1-X-S-RA
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U? MCP2562FD-E/SN

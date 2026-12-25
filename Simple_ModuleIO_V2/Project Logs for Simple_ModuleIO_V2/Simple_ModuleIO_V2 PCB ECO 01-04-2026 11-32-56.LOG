@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=GPIO-DO Pin=U5-9
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S

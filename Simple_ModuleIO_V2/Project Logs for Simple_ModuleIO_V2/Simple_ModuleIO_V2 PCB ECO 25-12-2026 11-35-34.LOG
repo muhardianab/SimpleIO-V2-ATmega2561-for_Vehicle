@@ -1,0 +1,114 @@
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=C1
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C4
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=C4
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C20
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C21
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C23
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C31
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C34
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=C43
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C43
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C44
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C52
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C53
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=C54
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C54
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C54
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C55
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C56
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C57
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C57
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=C58
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C58
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=C58
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C59
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C61
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=C62
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=C62
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=D2
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=ISO3
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=R21
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=R22
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R34
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R35
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R41
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R43
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=R43
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R51
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R52
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R53
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R54
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=R56
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=TVS1
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=TVS1
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=TVS1
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=TVS3
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=U3
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=U4
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=U4
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=U6
+Added Pin To Net: NetName=GND_ISO2 Pin=U1-8
+Added Pin To Net: NetName=GND_ISO2 Pin=U1-14
+Added Pin To Net: NetName=GND_ISO2 Pin=U6-12
+Added Pin To Net: NetName=GND_ISO2 Pin=U6-16
+Change Net Name : Old Net Name=GND_ISO2 New Net Name=CAN_CS
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component C1 CC1812KKX7R9BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component C2 CC1812KKX7R9BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component C3 CC1812KKX7R9BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component C5 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C11 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C12 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C13 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C14 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C15 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C16 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C17 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C19 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C20 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C21 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C22 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C24 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C25 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C26 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component C27 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C31 CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C32 CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C33 CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C34 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C35 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C36 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component C37 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component C41 CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component C42 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component C43 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component Cp2 EEHZT1J470P
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component D3 1N4148WSTR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component ISO1 DPC817S-X-TR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component ISO4 DPC817S-X-TR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS3 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R11 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R13 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R14 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R15 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R16 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R17 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R18 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R19 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R20 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component R21 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component R31 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component R32 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component R33 CRGH0805F10K
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component R34 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component TVS2 TPD1E10B06DPYR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component TVS4 TPD1E10B06DPYR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component TVS7 SMBJ36CA
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component TVS8 TPD1E10B06DPYR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component TVS9 SMBJ36CA
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component U3 TPS3430WDRCR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component U4 OPA320SAIDBVR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component U5 SN74HC14DR
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U6 MCP2515-E/SO
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U7 MCP2562FD-E/SN

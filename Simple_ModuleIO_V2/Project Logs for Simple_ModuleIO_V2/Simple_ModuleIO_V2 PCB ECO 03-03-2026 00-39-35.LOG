@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=AI+ Pin=AI-1
+Removed Pin From Net: NetName=AI- Pin=AI-2
+Removed Pin From Net: NetName=DI_DRY-P Pin=DI-DC-1
+Removed Pin From Net: NetName=DI_DRY-N Pin=DI-DC-2
+Removed Pin From Net: NetName=DIWC_9-36VDC Pin=DI-WC-1
+Removed Pin From Net: NetName=DIWC_COMMON_GND Pin=DI-WC-2
+Removed Pin From Net: NetName=PI_9-36VDC Pin=PI-1
+Removed Pin From Net: NetName=PI_COMMON_GND Pin=PI-2
+Added Pin To Net: NetName=AI- Pin=AI-1
+Added Pin To Net: NetName=AI+ Pin=AI-2
+Added Pin To Net: NetName=DI_DRY-N Pin=DI-DC-1
+Added Pin To Net: NetName=DI_DRY-P Pin=DI-DC-2
+Added Pin To Net: NetName=DIWC_COMMON_GND Pin=DI-WC-1
+Added Pin To Net: NetName=DIWC_9-36VDC Pin=DI-WC-2
+Added Pin To Net: NetName=PI_COMMON_GND Pin=PI-1
+Added Pin To Net: NetName=PI_9-36VDC Pin=PI-2
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U? MCP2562FD-E/SN

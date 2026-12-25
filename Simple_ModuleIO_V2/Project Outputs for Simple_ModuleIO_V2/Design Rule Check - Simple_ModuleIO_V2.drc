@@ -1,0 +1,550 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\MUHARDIANAB\Documents\GitHub\ETA_testCandidate-ioMODULE\Simple_ModuleIO_V2\Simple_ModuleIO_V2.PcbDoc
+Date     : 25/12/2026
+Time     : 11:40:46
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Clearance Constraint (Gap=0.127mm) (All),(All)
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad 60-1(143.879mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad 60-2(145.53mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C_DIDC-1(73.3mm,90.676mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C_DIDC-1(73.3mm,90.676mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C_DIDC-2(73.3mm,92.124mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C_DIDC-2(73.3mm,92.124mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C1-1(59.1mm,59.8mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C11-1(100mm,74.324mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C11-1(100mm,74.324mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C11-2(100mm,72.876mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C11-2(100mm,72.876mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C1-2(54.61mm,59.8mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C12-1(101.9mm,74.324mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C12-2(101.9mm,72.876mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C13-1(77.376mm,78.4mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C13-1(77.376mm,78.4mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C13-2(78.824mm,78.4mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C13-2(78.824mm,78.4mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C14-1(100.176mm,80.8mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C14-2(101.624mm,80.8mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C15-1(100.7mm,98.176mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C15-1(100.7mm,98.176mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C15-2(100.7mm,99.624mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C15-2(100.7mm,99.624mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C16-1(77.476mm,70.9mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C16-1(77.476mm,70.9mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C16-2(78.924mm,70.9mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C16-2(78.924mm,70.9mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C17-1(75.3mm,73.876mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C17-2(75.3mm,75.324mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C19-1(84.2mm,89.083mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C19-2(84.2mm,87.635mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C20-1(85.9mm,89.083mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C20-1(85.9mm,89.083mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C20-2(85.9mm,87.635mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C20-2(85.9mm,87.635mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C2-1(45mm,52.145mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C2-1(45mm,52.145mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C21-1(87.6mm,89.083mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C21-2(87.6mm,87.635mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C2-2(45mm,47.655mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C2-2(45mm,47.655mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C22-1(83.3mm,96.017mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C22-1(83.3mm,96.017mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C22-2(83.3mm,97.465mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C22-2(83.3mm,97.465mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C23-1(81.6mm,96.017mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C23-1(81.6mm,96.017mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C23-2(81.6mm,97.465mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C23-2(81.6mm,97.465mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C24-1(88.6mm,106.735mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C24-1(88.6mm,106.735mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C24-2(88.6mm,108.183mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C24-2(88.6mm,108.183mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C25-1(65.776mm,79.6mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C25-2(67.224mm,79.6mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad C25-2(67.224mm,79.6mm) on Bottom Layer And Track (67.224mm,79.6mm)(69.7mm,79.6mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad C25-2(67.224mm,79.6mm) on Bottom Layer And Track (67.2mm,79.624mm)(67.224mm,79.6mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad C25-2(67.224mm,79.6mm) on Bottom Layer And Track (67.2mm,79.624mm)(67.2mm,81.2mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C26-1(69.7mm,74.517mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C26-1(69.7mm,74.517mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C26-2(69.7mm,75.965mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C26-2(69.7mm,75.965mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C27-1(72.5mm,74.517mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C27-1(72.5mm,74.517mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C27-2(72.5mm,75.965mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C27-2(72.5mm,75.965mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C3-1(45mm,52.145mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C3-1(45mm,52.145mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C31-1(125.725mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C31-1(125.725mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C31-2(124.074mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C31-2(124.074mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C3-2(45mm,47.655mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C3-2(45mm,47.655mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C32-1(114.826mm,57.076mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C32-1(114.826mm,57.076mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C32-2(113.175mm,57.076mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C32-2(113.175mm,57.076mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C33-1(136.725mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C33-1(136.725mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C33-2(135.074mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C33-2(135.074mm,57.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C34-1(119.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C34-1(119.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C34-2(119.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C34-2(119.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C35-1(108.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C35-1(108.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C35-2(108.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C35-2(108.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C36-1(130.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C36-1(130.4mm,61.576mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C36-2(130.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C36-2(130.4mm,63.024mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C37-1(103.8mm,79.124mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C37-1(103.8mm,79.124mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C37-2(103.8mm,77.676mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C37-2(103.8mm,77.676mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C4-1(54mm,102.776mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C4-1(54mm,102.776mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C41-1(149.096mm,55.474mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C41-1(149.096mm,55.474mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad C41-1(149.096mm,55.474mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C41-2(149.096mm,57.125mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C41-2(149.096mm,57.125mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad C41-2(149.096mm,57.125mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C4-2(54mm,104.224mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C4-2(54mm,104.224mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C42-1(141.227mm,56.976mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C42-1(141.227mm,56.976mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C42-2(141.227mm,58.424mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C42-2(141.227mm,58.424mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.002mm < 0.127mm) Between Pad C43-1(149.176mm,56.95mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C43-1(149.176mm,56.95mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C43-1(149.176mm,56.95mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C43-2(150.624mm,56.95mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C43-2(150.624mm,56.95mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C44-1(83.625mm,57.63mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C44-1(83.625mm,57.63mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C44-2(81.974mm,57.63mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C44-2(81.974mm,57.63mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C5-1(73.4mm,102.776mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C51-1(107.4mm,101.276mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C51-2(107.4mm,102.724mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C5-2(73.4mm,104.224mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C52-1(119.1mm,92.076mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C52-1(119.1mm,92.076mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C52-2(119.1mm,93.524mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C52-2(119.1mm,93.524mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C53-1(123mm,92.1mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C53-1(123mm,92.1mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C53-2(123mm,96.59mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C53-2(123mm,96.59mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C54-1(111.424mm,106.4mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C54-1(111.424mm,106.4mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C54-2(109.976mm,106.4mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C54-2(109.976mm,106.4mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C55-1(113.5mm,103.324mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C55-1(113.5mm,103.324mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C55-2(113.5mm,101.876mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C55-2(113.5mm,101.876mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C56-1(115mm,93.524mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C56-2(115mm,92.076mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C57-1(143.524mm,101mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C57-1(143.524mm,101mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C57-2(142.076mm,101mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C57-2(142.076mm,101mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C58-1(118.676mm,58.1mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C58-1(118.676mm,58.1mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C58-2(120.124mm,58.1mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C58-2(120.124mm,58.1mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C59-1(141.725mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C59-1(141.725mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C59-2(140.074mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C59-2(140.074mm,88.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C61-1(131.6mm,83.775mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C61-1(131.6mm,83.775mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C61-2(131.6mm,85.426mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C61-2(131.6mm,85.426mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C62-1(134.8mm,83.775mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C62-1(134.8mm,83.775mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C62-2(134.8mm,85.426mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad C62-2(134.8mm,85.426mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad D3-1(117.265mm,95.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad D3-2(115.335mm,95.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad DS1-1(102.735mm,95.5mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad DS1-2(104.665mm,95.5mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L1-1(47.8mm,56.9mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L1-2(49.8mm,56.9mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L2-1(100.151mm,82.7mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L2-1(100.151mm,82.7mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L2-2(101.649mm,82.7mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L2-2(101.649mm,82.7mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L3-1(142.973mm,55.1mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad L3-2(144.827mm,55.1mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R11-1(102.3mm,98.125mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R11-1(102.3mm,98.125mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R11-2(102.3mm,99.675mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R11-2(102.3mm,99.675mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R13-1(86.75mm,99.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R13-1(86.75mm,99.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R13-2(86.75mm,97.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R13-2(86.75mm,97.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R14-1(85.05mm,99.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R14-2(85.05mm,97.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R15-1(83.2mm,106.684mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R15-2(83.2mm,108.233mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R16-1(86.8mm,106.684mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R16-2(86.8mm,108.233mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R17-1(85mm,106.684mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R17-1(85mm,106.684mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R17-2(85mm,108.233mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R17-2(85mm,108.233mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R18-1(94mm,94.625mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R18-1(94mm,94.625mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R18-2(94mm,96.175mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R18-2(94mm,96.175mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R19-1(95.74mm,94.625mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R19-1(95.74mm,94.625mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R19-2(95.74mm,96.175mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R19-2(95.74mm,96.175mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R20-1(77.325mm,80.8mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R20-2(78.875mm,80.8mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R21-1(65.725mm,77.9mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R21-2(67.275mm,77.9mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R22-1(71.875mm,82.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R22-1(71.875mm,82.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R22-2(70.325mm,82.5mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R22-2(70.325mm,82.5mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R31-1(120.8mm,54.925mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R31-2(120.8mm,56.475mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R32-1(121.2mm,63.075mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R32-1(121.2mm,63.075mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R32-2(121.2mm,61.525mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R32-2(121.2mm,61.525mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-1(110.2mm,63.075mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-1(110.2mm,63.075mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-1(110.2mm,63.075mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-2(110.2mm,61.525mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-2(110.2mm,61.525mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R34-2(110.2mm,61.525mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R36-1(139.8mm,62.975mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R36-2(139.8mm,61.425mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R37-1(121.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R37-1(121.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R37-2(121.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R37-2(121.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-1(110.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-1(110.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-1(110.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-2(110.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-2(110.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R38-2(110.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R39-1(132.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R39-1(132.2mm,63.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R39-2(132.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R39-2(132.2mm,61.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R41-1(143.125mm,57.102mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R41-2(144.675mm,57.102mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R42-1(150.675mm,55.1mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R42-1(150.675mm,55.1mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R42-2(149.125mm,55.1mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R42-2(149.125mm,55.1mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R43-1(78.775mm,57.6mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R43-2(77.225mm,57.6mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-1(99.225mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-1(99.225mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-1(99.225mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-2(100.775mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-2(100.775mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R44-2(100.775mm,58.55mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-1(99.225mm,58.55mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-1(99.225mm,58.55mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-1(99.225mm,58.55mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-2(100.775mm,58.55mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-2(100.775mm,58.55mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R45-2(100.775mm,58.55mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R46-1(100.775mm,56.7mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R46-1(100.775mm,56.7mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R46-2(99.225mm,56.7mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R46-2(99.225mm,56.7mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R47-1(100.775mm,54.9mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R47-1(100.775mm,54.9mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R47-2(99.225mm,54.9mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R47-2(99.225mm,54.9mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R48-1(106.3mm,63.075mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R48-1(106.3mm,63.075mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R48-2(106.3mm,61.525mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R48-2(106.3mm,61.525mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R51-1(113.7mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R51-1(113.7mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R51-2(113.7mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R51-2(113.7mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R52-1(109.4mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R52-1(109.4mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R52-2(109.4mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R52-2(109.4mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R53-1(117.6mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R53-2(117.6mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R54-1(116.3mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R54-1(116.3mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R54-2(116.3mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R54-2(116.3mm,93.575mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R55-1(140.074mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R55-1(140.074mm,92.025mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R55-2(140.074mm,90.475mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad R55-2(140.074mm,90.475mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_AI-1(150.025mm,63.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_AI-2(151.575mm,63.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_CAN-1(150.025mm,88.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_CAN-1(150.025mm,88.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_CAN-2(151.575mm,88.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_CAN-2(151.575mm,88.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIDC-1(150.025mm,73.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIDC-1(150.025mm,73.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIDC-2(151.575mm,73.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIDC-2(151.575mm,73.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIWC-1(150.025mm,78.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIWC-1(150.025mm,78.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIWC-2(151.575mm,78.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_DIWC-2(151.575mm,78.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PI-1(150.025mm,68.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PI-1(150.025mm,68.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PI-2(151.575mm,68.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PI-2(151.575mm,68.3mm) on Top Layer And Region (0 hole(s)) Top Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PWR-1(150.025mm,93.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad RL_PWR-2(151.575mm,93.3mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-1(64.254mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-1(64.254mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-1(64.254mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-1(64.254mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-2(60.546mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-2(60.546mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-2(60.546mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS1-2(60.546mm,46.2mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-1(112.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-1(112.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-1(112.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-1(112.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-2(115.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-2(115.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-2(115.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS6-2(115.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-1(134.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-1(134.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-1(134.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-1(134.146mm,46mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-2(137.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-2(137.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-2(137.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS7-2(137.854mm,46mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-1(90.146mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-1(90.146mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-1(90.146mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-2(93.854mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-2(93.854mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.051mm < 0.127mm) Between Pad TVS9-2(93.854mm,56.4mm) on Bottom Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad U3-5(69.7mm,79.6mm) on Bottom Layer And Track (67.224mm,79.6mm)(69.7mm,79.6mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Pad U4-1(144.338mm,56.95mm) on Top Layer And Region (0 hole(s)) Keep-Out Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Bottom Layer And Track (51.5mm,59.8mm)(54.61mm,59.8mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Bottom Layer And Track (59.1mm,59.7mm)(62.1mm,59.7mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (117.749mm,57.8mm)(120.651mm,57.8mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (119.1mm,88.451mm)(119.1mm,95.2mm) on Power Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (120.124mm,58.1mm)(125.972mm,58.1mm) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (135.248mm,91.3mm)(143.435mm,91.3mm) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (141.2mm,55.023mm)(141.2mm,58.351mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (144.338mm,56.95mm)(144.338mm,68.862mm) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Keep-Out Layer And Track (42.545mm,47.655mm)(43.933mm,47.655mm) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Top Layer And Track (42.545mm,47.655mm)(43.933mm,47.655mm) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 0.127mm) Between Region (0 hole(s)) Top Layer And Track (45.5mm,56.8mm)(47.8mm,56.8mm) on Top Layer 
+Rule Violations :351
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.127mm) (Max=1.27mm) (Preferred=0.254mm) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+   Violation between Hole Size Constraint: (6mm > 2.54mm) Pad CAN Bus-(122.785mm,82mm) on Multi-Layer Actual Hole Size = 6mm
+   Violation between Hole Size Constraint: (6mm > 2.54mm) Pad CAN Bus-(143.615mm,82mm) on Multi-Layer Actual Hole Size = 6mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Via (156mm,106mm) from Top Layer to Bottom Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Via (156mm,44mm) from Top Layer to Bottom Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Via (44mm,106mm) from Top Layer to Bottom Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Via (44mm,44mm) from Top Layer to Bottom Layer Actual Hole Size = 3mm
+Rule Violations :6
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad TVS2-1(86.4mm,103.2mm) on Bottom Layer And Pad TVS2-2(85.4mm,103.2mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad TVS3-1(89.2mm,97.525mm) on Top Layer And Pad TVS3-2(90.2mm,97.525mm) on Top Layer [Top Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad TVS4-1(82.6mm,97.525mm) on Top Layer And Pad TVS4-2(81.6mm,97.525mm) on Top Layer [Top Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad TVS5-1(128.5mm,58.4mm) on Bottom Layer And Pad TVS5-2(128.5mm,57.4mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad TVS8-1(146.5mm,47.6mm) on Bottom Layer And Pad TVS8-2(147.5mm,47.6mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-1(87.15mm,94.935mm) on Top Layer And Pad U2-2(86.65mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.015mm < 0.254mm) Between Pad U2-1(87.15mm,94.935mm) on Top Layer And Pad U2-24(87.835mm,94.25mm) on Top Layer [Top Solder] Mask Sliver [0.015mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-1(87.15mm,94.935mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-10(83.965mm,92.75mm) on Top Layer And Pad U2-11(83.965mm,92.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-10(83.965mm,92.75mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-10(83.965mm,92.75mm) on Top Layer And Pad U2-9(83.965mm,93.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-11(83.965mm,92.25mm) on Top Layer And Pad U2-12(83.965mm,91.75mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-11(83.965mm,92.25mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.015mm < 0.254mm) Between Pad U2-12(83.965mm,91.75mm) on Top Layer And Pad U2-13(84.65mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.015mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-12(83.965mm,91.75mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-13(84.65mm,91.065mm) on Top Layer And Pad U2-14(85.15mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-13(84.65mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-14(85.15mm,91.065mm) on Top Layer And Pad U2-15(85.65mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-14(85.15mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-15(85.65mm,91.065mm) on Top Layer And Pad U2-16(86.15mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-15(85.65mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-16(86.15mm,91.065mm) on Top Layer And Pad U2-17(86.65mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-16(86.15mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-17(86.65mm,91.065mm) on Top Layer And Pad U2-18(87.15mm,91.065mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-17(86.65mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.015mm < 0.254mm) Between Pad U2-18(87.15mm,91.065mm) on Top Layer And Pad U2-19(87.835mm,91.75mm) on Top Layer [Top Solder] Mask Sliver [0.015mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-18(87.15mm,91.065mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-19(87.835mm,91.75mm) on Top Layer And Pad U2-20(87.835mm,92.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-19(87.835mm,91.75mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-2(86.65mm,94.935mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-2(86.65mm,94.935mm) on Top Layer And Pad U2-3(86.15mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-20(87.835mm,92.25mm) on Top Layer And Pad U2-21(87.835mm,92.75mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-20(87.835mm,92.25mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-21(87.835mm,92.75mm) on Top Layer And Pad U2-22(87.835mm,93.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-21(87.835mm,92.75mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-22(87.835mm,93.25mm) on Top Layer And Pad U2-23(87.835mm,93.75mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-22(87.835mm,93.25mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-23(87.835mm,93.75mm) on Top Layer And Pad U2-24(87.835mm,94.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-23(87.835mm,93.75mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-24(87.835mm,94.25mm) on Top Layer And Pad U2-25(85.9mm,93mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-3(86.15mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-4(85.65mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-5(85.15mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-6(84.65mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-7(83.965mm,94.25mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-8(83.965mm,93.75mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.087mm < 0.254mm) Between Pad U2-25(85.9mm,93mm) on Top Layer And Pad U2-9(83.965mm,93.25mm) on Top Layer [Top Solder] Mask Sliver [0.087mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-3(86.15mm,94.935mm) on Top Layer And Pad U2-4(85.65mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-4(85.65mm,94.935mm) on Top Layer And Pad U2-5(85.15mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-5(85.15mm,94.935mm) on Top Layer And Pad U2-6(84.65mm,94.935mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.015mm < 0.254mm) Between Pad U2-6(84.65mm,94.935mm) on Top Layer And Pad U2-7(83.965mm,94.25mm) on Top Layer [Top Solder] Mask Sliver [0.015mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-7(83.965mm,94.25mm) on Top Layer And Pad U2-8(83.965mm,93.75mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.037mm < 0.254mm) Between Pad U2-8(83.965mm,93.75mm) on Top Layer And Pad U2-9(83.965mm,93.25mm) on Top Layer [Top Solder] Mask Sliver [0.037mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-1(69.7mm,77.6mm) on Bottom Layer And Pad U3-2(69.7mm,78.1mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-10(72.5mm,77.6mm) on Bottom Layer And Pad U3-9(72.5mm,78.1mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-2(69.7mm,78.1mm) on Bottom Layer And Pad U3-3(69.7mm,78.6mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-3(69.7mm,78.6mm) on Bottom Layer And Pad U3-4(69.7mm,79.1mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-4(69.7mm,79.1mm) on Bottom Layer And Pad U3-5(69.7mm,79.6mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-6(72.5mm,79.6mm) on Bottom Layer And Pad U3-7(72.5mm,79.1mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-7(72.5mm,79.1mm) on Bottom Layer And Pad U3-8(72.5mm,78.6mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.252mm < 0.254mm) Between Pad U3-8(72.5mm,78.6mm) on Bottom Layer And Pad U3-9(72.5mm,78.1mm) on Bottom Layer [Bottom Solder] Mask Sliver [0.252mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.092mm < 0.254mm) Between Pad USB-A1_B12(89.1mm,101.65mm) on Top Layer And Pad USB-SH1(90.22mm,102.22mm) on Multi-Layer [Top Solder] Mask Sliver [0.092mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.092mm < 0.254mm) Between Pad USB-B1_A12(82.7mm,101.65mm) on Top Layer And Pad USB-SH2(81.58mm,102.22mm) on Multi-Layer [Top Solder] Mask Sliver [0.092mm]
+Rule Violations :63
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (0.095mm < 0.254mm) Between Arc (81.177mm,73.05mm) on Top Overlay And Pad U1-27(81.953mm,73.6mm) on Top Layer [Top Overlay] to [Top Solder] clearance [0.095mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Arc (81.177mm,73.05mm) on Top Overlay And Pad U1-28(81.953mm,72.8mm) on Top Layer [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad AI-1(149.096mm,51.76mm) on Multi-Layer And Track (143.368mm,53.284mm)(150.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad AI-1(149.096mm,51.76mm) on Multi-Layer And Track (150.632mm,50.795mm)(150.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad AI-2(144.905mm,51.76mm) on Multi-Layer And Track (143.368mm,50.795mm)(143.368mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad AI-2(144.905mm,51.76mm) on Multi-Layer And Track (143.368mm,53.284mm)(150.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.106mm < 0.254mm) Between Pad C1-1(59.1mm,59.8mm) on Bottom Layer And Text ".Designator" (58.4mm,59.2mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.106mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad C2-1(45mm,52.145mm) on Top Layer And Text ".Designator" (44.365mm,53.393mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad C3-1(45mm,52.145mm) on Bottom Layer And Text ".Designator" (45.7mm,51.7mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad C53-1(123mm,92.1mm) on Bottom Layer And Text ".Designator" (122.4mm,92.559mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.052mm < 0.254mm) Between Pad C53-2(123mm,96.59mm) on Bottom Layer And Text ".Designator" (122.4mm,92.559mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.052mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad Cp1-2(51.4mm,107.05mm) on Top Layer And Track (41mm,109mm)(159mm,109mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad Cp2-2(76mm,107.05mm) on Top Layer And Track (41mm,109mm)(159mm,109mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.183mm < 0.254mm) Between Pad D2-1(66.56mm,69.862mm) on Bottom Layer And Text "*" (64.973mm,70.497mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.183mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad D3-1(117.265mm,95.2mm) on Bottom Layer And Text "*" (118.72mm,94.565mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.154mm < 0.254mm) Between Pad DB-1(59.4mm,63.45mm) on Multi-Layer And Text "*" (61.018mm,63.067mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.154mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad DI-DC-1(127.095mm,51.76mm) on Multi-Layer And Track (121.368mm,53.284mm)(128.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad DI-DC-1(127.095mm,51.76mm) on Multi-Layer And Track (128.632mm,50.795mm)(128.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad DI-DC-2(122.904mm,51.76mm) on Multi-Layer And Track (121.368mm,50.795mm)(121.368mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad DI-DC-2(122.904mm,51.76mm) on Multi-Layer And Track (121.368mm,53.284mm)(128.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad DI-WC-1(116.096mm,51.76mm) on Multi-Layer And Track (110.368mm,53.284mm)(117.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad DI-WC-1(116.096mm,51.76mm) on Multi-Layer And Track (117.632mm,50.795mm)(117.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad DI-WC-2(111.905mm,51.76mm) on Multi-Layer And Track (110.368mm,50.795mm)(110.368mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad DI-WC-2(111.905mm,51.76mm) on Multi-Layer And Track (110.368mm,53.284mm)(117.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad DS1-1(102.735mm,95.5mm) on Top Layer And Text "*" (101.28mm,94.865mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.228mm < 0.254mm) Between Pad PB_RST-3(104.855mm,99.01mm) on Multi-Layer And Track (105.033mm,97.363mm)(105.033mm,97.817mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.228mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.228mm < 0.254mm) Between Pad PB_RST-4(97.845mm,99.01mm) on Multi-Layer And Track (97.667mm,97.363mm)(97.667mm,97.817mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.228mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad PI-1(138.095mm,51.76mm) on Multi-Layer And Track (132.368mm,53.284mm)(139.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad PI-1(138.095mm,51.76mm) on Multi-Layer And Track (139.632mm,50.795mm)(139.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad PI-2(133.904mm,51.76mm) on Multi-Layer And Track (132.368mm,50.795mm)(132.368mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad PI-2(133.904mm,51.76mm) on Multi-Layer And Track (132.368mm,53.284mm)(139.632mm,53.284mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad PS2-1(70.096mm,52mm) on Multi-Layer And Track (64.368mm,53.524mm)(71.632mm,53.524mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad PS2-1(70.096mm,52mm) on Multi-Layer And Track (71.632mm,51.035mm)(71.632mm,53.524mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.203mm < 0.254mm) Between Pad PS2-2(65.905mm,52mm) on Multi-Layer And Track (64.368mm,51.035mm)(64.368mm,53.524mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.203mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.19mm < 0.254mm) Between Pad PS2-2(65.905mm,52mm) on Multi-Layer And Track (64.368mm,53.524mm)(71.632mm,53.524mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.19mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS1-1(64.254mm,46.2mm) on Bottom Layer And Text ".Designator" (64.8mm,45.5mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS1-2(60.546mm,46.2mm) on Bottom Layer And Text ".Designator" (64.8mm,45.5mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS6-1(112.146mm,46mm) on Bottom Layer And Text ".Designator" (116.4mm,45.3mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS6-2(115.854mm,46mm) on Bottom Layer And Text ".Designator" (116.4mm,45.3mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS7-1(134.146mm,46mm) on Bottom Layer And Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS7-2(137.854mm,46mm) on Bottom Layer And Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS9-1(90.146mm,56.4mm) on Bottom Layer And Text ".Designator" (94.5mm,55.7mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad TVS9-2(93.854mm,56.4mm) on Bottom Layer And Text ".Designator" (94.5mm,55.7mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.11mm < 0.254mm) Between Pad U1-1(95.7mm,83.347mm) on Top Layer And Text "*" (95.846mm,85.036mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.11mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.176mm < 0.254mm) Between Pad U3-1(69.7mm,77.6mm) on Bottom Layer And Track (69.475mm,76.975mm)(69.475mm,77.2mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.176mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.226mm < 0.254mm) Between Pad U3-10(72.5mm,77.6mm) on Bottom Layer And Track (72.725mm,76.975mm)(72.725mm,77.15mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.226mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.226mm < 0.254mm) Between Pad U3-5(69.7mm,79.6mm) on Bottom Layer And Track (69.475mm,80.05mm)(69.475mm,80.225mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.226mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.226mm < 0.254mm) Between Pad U3-6(72.5mm,79.6mm) on Bottom Layer And Track (72.725mm,80.05mm)(72.725mm,80.225mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.226mm]
+Rule Violations :48
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (0.252mm < 0.254mm) Between Arc (107.623mm,104.15mm) on Top Overlay And Text "Y2" (107.77mm,104.373mm) on Top Overlay Silk Text to Silk Clearance [0.252mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Arc (45mm,53.539mm) on Top Overlay And Text ".Designator" (44.365mm,53.393mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Arc (87.15mm,95.975mm) on Top Overlay And Text "R13" (85.98mm,95.806mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "*" (105.459mm,75.365mm) on Top Overlay And Track (105.204mm,76.279mm)(105.204mm,80.521mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.213mm < 0.254mm) Between Text "*" (106.458mm,102.135mm) on Top Overlay And Text "C51" (106.325mm,102.173mm) on Top Overlay Silk Text to Silk Clearance [0.213mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "*" (140.514mm,99.483mm) on Bottom Overlay And Track (140.222mm,94.517mm)(140.222mm,98.683mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "*" (143.766mm,57.381mm) on Top Overlay And Track (144.697mm,57.651mm)(146.703mm,57.651mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.192mm < 0.254mm) Between Text "*" (55.843mm,103.065mm) on Top Overlay And Track (55.55mm,100.85mm)(55.55mm,107.65mm) on Top Overlay Silk Text to Silk Clearance [0.192mm]
+   Violation between Silk To Silk Clearance Constraint: (0.246mm < 0.254mm) Between Text "*" (55.843mm,103.065mm) on Top Overlay And Track (57.05mm,101.775mm)(57.05mm,108.125mm) on Top Overlay Silk Text to Silk Clearance [0.246mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "*" (61.018mm,63.067mm) on Top Overlay And Track (61.105mm,56.075mm)(61.105mm,64.03mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.084mm < 0.254mm) Between Text "*" (65.665mm,101.577mm) on Top Overlay And Track (57.05mm,101.775mm)(68.81mm,101.775mm) on Top Overlay Silk Text to Silk Clearance [0.084mm]
+   Violation between Silk To Silk Clearance Constraint: (0.246mm < 0.254mm) Between Text "*" (65.665mm,101.577mm) on Top Overlay And Track (64.375mm,100.37mm)(70.725mm,100.37mm) on Top Overlay Silk Text to Silk Clearance [0.246mm]
+   Violation between Silk To Silk Clearance Constraint: (0.118mm < 0.254mm) Between Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay And Track (131.428mm,46mm)(132.698mm,46mm) on Bottom Overlay Silk Text to Silk Clearance [0.118mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay And Track (131.682mm,46mm)(132.444mm,45.365mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.027mm < 0.254mm) Between Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay And Track (131.682mm,46mm)(132.444mm,45.492mm) on Bottom Overlay Silk Text to Silk Clearance [0.027mm]
+   Violation between Silk To Silk Clearance Constraint: (0.147mm < 0.254mm) Between Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay And Track (131.682mm,46mm)(132.444mm,45.619mm) on Bottom Overlay Silk Text to Silk Clearance [0.147mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text ".Designator" (132.507mm,46.635mm) on Bottom Overlay And Track (132.444mm,45.365mm)(132.444mm,46.635mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_AI" (159.156mm,61.798mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_CAN" (159.182mm,86.284mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_DIDC" (159.182mm,71.095mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_DIWC" (159.182mm,75.997mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_DO" (159.182mm,81.534mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_PI" (159.156mm,66.802mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "LED_PWR" (159.156mm,91.135mm) on Top Overlay And Track (159mm,41mm)(159mm,109mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.152mm < 0.254mm) Between Text "R13" (85.98mm,95.806mm) on Top Overlay And Text "R14" (84.277mm,95.806mm) on Top Overlay Silk Text to Silk Clearance [0.152mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "RefDes" (54.985mm,81.905mm) on Top Overlay And Text "REFDES" (55.303mm,81.905mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+Rule Violations :26
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Track (132.2mm,59.8mm)(132.2mm,61.525mm) on Bottom Layer 
+   Violation between Net Antennae: Track (132.2mm,62.975mm)(132.2mm,64.9mm) on Bottom Layer 
+   Violation between Net Antennae: Track (67.224mm,79.6mm)(69.7mm,79.6mm) on Bottom Layer 
+   Violation between Net Antennae: Via (156mm,44mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (44mm,106mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (51.5mm,56.9mm) from Top Layer to Bottom Layer 
+Rule Violations :6
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:03

@@ -1,0 +1,11 @@
+Added Component: Designator=R45(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=WD_GATE Pin=R45-1
+Added Pin To Net: NetName=NetISO4_4 Pin=R45-2
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R45 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R46 RC0603JR-070RL

@@ -1,0 +1,18 @@
+Added Component: Designator=LED_CAN(Broadcom_0_MFG)
+Added Component: Designator=RL_CAN(RC0603N_YAG)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND_ISO Pin=LED_CAN-1
+Added Pin To Net: NetName=LED-CAN Pin=RL_CAN-1
+Added Pin To Net: NetName=LED-CAN Pin=U1-10
+Added Net: Name=LED-CAN
+Added Pin To Net: NetName=NetLED_CAN_2 Pin=LED_CAN-2
+Added Pin To Net: NetName=NetLED_CAN_2 Pin=RL_CAN-2
+Added Net: Name=NetLED_CAN_2
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component LED_CAN HLMP-1719
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R46 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component RL_CAN RC0603JR-070RL

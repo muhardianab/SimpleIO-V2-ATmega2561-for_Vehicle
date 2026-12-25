@@ -1,0 +1,14 @@
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=C44
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=R36
+Removed Member From Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=R38
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C54 CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component Q1 IPD50N03S4L-06
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet3_GPIO-1 Member=Component R39 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R41 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R42 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R43 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R45 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet4_GPIO-2 Member=Component R46 RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U6 MCP2562FD-E/SN

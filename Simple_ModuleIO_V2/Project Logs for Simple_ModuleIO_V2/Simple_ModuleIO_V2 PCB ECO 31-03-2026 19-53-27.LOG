@@ -1,0 +1,13 @@
+Added Component: Designator=LED_USB(LED4_553-0133F_DIA)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Dialight"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "553-0211F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Unknown"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetLED_USB_1 Pin=LED_USB-1
+Added Pin To Net: NetName=NetLED_USB_2 Pin=LED_USB-2
+Added Pin To Net: NetName=NetLED_USB_3 Pin=LED_USB-3
+Added Pin To Net: NetName=NetLED_USB_4 Pin=LED_USB-4
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet2_MCU Member=Component LED_USB 553-0211F
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS1 RSDW08F-05
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet1_PowerSupply Member=Component PS2 TME0505S

@@ -1,0 +1,69 @@
+Removed Pin From Net: NetName=AI- Pin=AI-1
+Removed Pin From Net: NetName=AI+ Pin=AI-2
+Removed Pin From Net: NetName=DI_DRY-N Pin=DI-DC-1
+Removed Pin From Net: NetName=DI_DRY-P Pin=DI-DC-2
+Removed Pin From Net: NetName=DIWC_COMMON_GND Pin=DI-WC-1
+Removed Pin From Net: NetName=DIWC_9-36VDC Pin=DI-WC-2
+Removed Pin From Net: NetName=PI_COMMON_GND Pin=PI-1
+Removed Pin From Net: NetName=PI_9-36VDC Pin=PI-2
+Change Component Footprint: Designator=AI Old Footprint=IPL1-102-01-X-S-RA-K New Footprint=IPBT-102-H1-XX-S-RA
+Change Component Footprint: Designator=DI-DC Old Footprint=IPL1-102-01-X-S-RA-K New Footprint=IPBT-102-H1-XX-S-RA
+Change Component Footprint: Designator=DI-WC Old Footprint=IPL1-102-01-X-S-RA-K New Footprint=IPBT-102-H1-XX-S-RA
+Change Component Footprint: Designator=PI Old Footprint=IPL1-102-01-X-S-RA-K New Footprint=IPBT-102-H1-XX-S-RA
+Change Component Comment : Designator=AI Old Comment=IPL1-102-01-X-S-RA-K New Comment=IPBT-102-H1-XX-S-RA
+Change Component Comment : Designator=DI-DC Old Comment=IPL1-102-01-X-S-RA-K New Comment=IPBT-102-H1-XX-S-RA
+Change Component Comment : Designator=DI-WC Old Comment=IPL1-102-01-X-S-RA-K New Comment=IPBT-102-H1-XX-S-RA
+Change Component Comment : Designator=PI Old Comment=IPL1-102-01-X-S-RA-K New Comment=IPBT-102-H1-XX-S-RA
+Change component parameters: Designator = "AI" ("AI"); Footprint = "IPL1-102-01-X-S-RA-K"; UniqueID = "\FUAYVFFS" ("\FUAYVFFS")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPBT-102-H1-XX-S-RA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "DI-DC" ("DI-DC"); Footprint = "IPL1-102-01-X-S-RA-K"; UniqueID = "\LQRGTADZ" ("\LQRGTADZ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPBT-102-H1-XX-S-RA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "DI-WC" ("DI-WC"); Footprint = "IPL1-102-01-X-S-RA-K"; UniqueID = "\RIAUVALB" ("\RIAUVALB")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPBT-102-H1-XX-S-RA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "PI" ("PI"); Footprint = "IPL1-102-01-X-S-RA-K"; UniqueID = "\SGFHWSVE" ("\SGFHWSVE")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Samtec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "IPBT-102-H1-XX-S-RA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=AI+ Pin=AI-1
+Added Pin To Net: NetName=AI- Pin=AI-2
+Added Pin To Net: NetName=DI_DRY-P Pin=DI-DC-1
+Added Pin To Net: NetName=DI_DRY-N Pin=DI-DC-2
+Added Pin To Net: NetName=DIWC_9-36VDC Pin=DI-WC-1
+Added Pin To Net: NetName=DIWC_COMMON_GND Pin=DI-WC-2
+Added Pin To Net: NetName=PI_9-36VDC Pin=PI-1
+Added Pin To Net: NetName=PI_COMMON_GND Pin=PI-2
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Add Net: Net with name "NetC?_1" already exists
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0805KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component C? CC0603KRX7R7BB104
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component R? RC0603JR-070RL
+Added Member To Class: ClassName=Simple_ModuleIO_V2-Sheet5_SerialCOM Member=Component U? MCP2562FD-E/SN
